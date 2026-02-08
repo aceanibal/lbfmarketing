@@ -7,7 +7,6 @@ import { CALENDLY_URL } from "@/lib/constants"
 
 const navLinks = [
   { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ]

@@ -33,7 +33,6 @@ export function Footer() {
               {[
                 { label: "Home", href: "#home" },
                 { label: "Services", href: "#services" },
-                { label: "Process", href: "#process" },
                 { label: "About", href: "#about" },
                 { label: "Contact", href: "#contact" },
               ].map((link) => (
